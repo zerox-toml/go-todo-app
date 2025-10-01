@@ -27,7 +27,7 @@ type Todo struct {
 }
 
 var (
-	db         *mongo.Database
+	db             *mongo.Database
 	todoCollection *mongo.Collection
 )
 
